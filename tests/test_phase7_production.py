@@ -1,3 +1,5 @@
+import sys
+
 import httpx
 import pytest
 from sqlalchemy import delete
@@ -38,7 +40,7 @@ async def test_retry_does_not_retry_permanent_error():
 @pytest.mark.asyncio
 async def test_subprocess_timeout_is_reported():
     result = await TestRunner().run(
-        ["cmd", "/c", "ping", "127.0.0.1", "-n", "10"],
+        [sys.executable, "-c", "import time; time.sleep(10)"],
         cwd=".",
         timeout=1,
     )
