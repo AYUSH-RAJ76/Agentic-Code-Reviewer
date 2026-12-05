@@ -39,8 +39,8 @@ jobs:
       - name: Validate frontend assets
         run: test -s frontend/index.html && test -s frontend/app.js && test -s frontend/styles.css
       - name: Validate Compose file
-        run: docker compose config
-        env:
-          POSTGRES_PASSWORD: ci-only-not-a-secret
+        run: |
+          printf 'POSTGRES_PASSWORD=ci-only-not-a-secret\n' > .env
+          docker compose config
       - name: Build API image
         run: docker build --tag ai-code-review-agent:ci .
