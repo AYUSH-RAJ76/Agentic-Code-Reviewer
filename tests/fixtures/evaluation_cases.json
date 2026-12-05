@@ -1,0 +1,7 @@
+[
+  {"id":"bug-null-check","category":"bug","expected":true,"predicted":true},
+  {"id":"security-raw-sql","category":"security","expected":true,"predicted":true},
+  {"id":"performance-n-plus-one","category":"performance","expected":true,"predicted":true},
+  {"id":"style-name","category":"style","expected":false,"predicted":true},
+  {"id":"safe-constant","category":"security","expected":false,"predicted":false}
+]

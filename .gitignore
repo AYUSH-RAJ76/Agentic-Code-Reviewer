@@ -1,0 +1,68 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+
+# ML and AI caches
+torchinductor*/
+.cache/
+huggingface_cache/
+chroma_db/
+chroma/
+vector_db/
+
+# Temporary files
+temp/
+tmp/
+
+# Frontend dependencies and builds
+node_modules/
+.next/
+.nuxt/
+
+# Docker overrides
+docker-compose.override.yml
